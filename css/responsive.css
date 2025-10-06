@@ -1,0 +1,166 @@
+/* MOBILE FIRST: 320px – 576px (already mostly done) */
+@media (max-width: 576px) {
+    .bar_icon {
+        background-color: azure;
+        font-size: 30px;
+        border-radius: 5px;
+    }
+    nav ul {
+        gap: 7px;
+    }
+    #hero {
+        padding-top: 30px;
+    }
+    #hero h1 {
+        font-size: 35px;
+        line-height: 40px;
+        margin: 20px;
+    }
+    .shape_img {
+        display: none;
+    }
+    .hero_buttons {
+        display: flex;
+        flex-direction: column;
+        margin-left: 20px;
+    }
+    .head_text button {
+        padding: 10px 10px;
+        margin-bottom: 10px;
+    }
+    .banner_img {
+        margin-top: 20px;
+        width: 100%;
+    }
+    #about h3 {
+        font-size: 30px;
+    }
+    #about p {
+        font-size: 14px;
+    }
+    #about p span {
+        font-size: 14px;
+        font-weight: 500;
+    }
+    .shapeabout {
+        display: none;
+    }
+    .about_img {
+        margin-top: 10px;
+        width: 280px;
+        height: 280px;
+        margin-left: 5px;
+    }
+    .song_img {
+        width: 80px;
+        top: 120px;
+        left: 20px;
+    }
+}
+
+/* TABLET: 577px – 992px */
+@media (min-width: 577px) and (max-width: 992px) {
+    #hero h1 {
+        font-size: 55px;
+        line-height: 60px;
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+    .hero_buttons {
+        margin-left: 0;
+        flex-wrap: wrap;
+    }
+    .head_text button {
+        padding: 12px 24px;
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+    .banner_img {
+        width: 100%;
+        margin-top: 20px;
+    }
+    #about h3 {
+        font-size: 45px;
+    }
+    #about p {
+        font-size: 16px;
+    }
+    #about p span {
+        font-size: 16px;
+    }
+    .about_img {
+        width: 450px;
+        height: 380px;
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    .song_img {
+        width: 100px;
+        top: 130px;
+        left: 40px;
+    }
+}
+
+/* DESKTOP: 993px – 1200px */
+@media (min-width: 993px) and (max-width: 1200px) {
+    #hero h1 {
+        font-size: 70px;
+        line-height: 80px;
+        margin-top: 40px;
+        margin-bottom: 50px;
+    }
+    .hero_buttons button {
+        padding: 12px 32px;
+        margin-right: 20px;
+    }
+    #about h3 {
+        font-size: 55px;
+    }
+    #about p {
+        font-size: 17px;
+    }
+    #about p span {
+        font-size: 17px;
+    }
+    .about_img {
+        width: 550px;
+        height: 480px;
+    }
+    .song_img {
+        width: 120px;
+        top: 140px;
+        left: 50px;
+    }
+}
+
+/* LARGE DESKTOP: 1201px and above */
+@media (min-width: 1201px) {
+    #hero h1 {
+        font-size: 86px;
+        line-height: 96px;
+        margin-top: 39px;
+        margin-bottom: 48px;
+    }
+    .hero_buttons button {
+        padding: 10px 32px;
+        margin-right: 24px;
+    }
+    #about h3 {
+        font-size: 63px;
+    }
+    #about p {
+        font-size: 18px;
+    }
+    #about p span {
+        font-size: 18px;
+    }
+    .about_img {
+        width: 665px;
+        height: 561px;
+    }
+    .song_img {
+        width: 140px;
+        top: 140px;
+        left: 70px;
+    }
+}
